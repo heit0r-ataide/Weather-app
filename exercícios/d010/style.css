@@ -1,0 +1,64 @@
+#myButton[type="submit"] {
+    background-color: #00db00;
+    font-size: 2rem;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#myButton[type="submit"]:hover {
+    background-color: hsl(122, 39%, 40%);
+}
+#title {
+    text-align: center;
+}
+#WeatherForm {
+    margin: 20px;
+    text-align: center;
+}
+#inputCity {
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+#card {
+    text-align: center;
+    background-image: linear-gradient(180deg, #75ffff, #ffcc54);
+    padding: 50px;
+    box-shadow: 2px 2px 2px #000000;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+.cityClass, .tempClass {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.75);
+    margin-bottom: 25px;
+}
+.humidityClass {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.descClass {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+.emojiClass {
+    margin: 0;
+    font-size: 7.5rem;
+}
+.errorClass {
+    font-weight: bold;
+    margin-bottom: 25px;
+    font-size: 2.5rem;
+}
