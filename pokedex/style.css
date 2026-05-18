@@ -1,0 +1,18 @@
+div {
+    align-items: center;
+    text-align: center;
+}
+img {
+    font-size: 3rem;
+}
+#pokemonName {
+    font-size: 2rem;
+    width: 500px;
+}
+button {
+    font-size: 2rem;
+    margin: 10px;
+}
+body {
+    background-color: rgb(255, 195, 127);
+}
